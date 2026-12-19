@@ -31,14 +31,14 @@
         <toolchain.jdk.version>[21,)</toolchain.jdk.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <distDirectory>${project.build.directory}</distDirectory>
-        <swt.version>3.135.0</swt.version>
+        <swt.version>3.136.0</swt.version>
     </properties>
     <dependencyManagement>
         <dependencies>
             <dependency>
                 <groupId>org.jspecify</groupId>
                 <artifactId>jspecify</artifactId>
-                <version>1.0.0</version>
+                <version>1.0.1</version>
             </dependency>
             <dependency>
                 <groupId>org.eclipse.platform</groupId>
